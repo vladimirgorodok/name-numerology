@@ -6,7 +6,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "android": "bash android/build-apk.sh \"Числовой профиль имени\" ru.namenumerology.app \"#0f172a\""
+    "android": "bash android/build-apk.sh \"Числовой профиль имени\" ru.namenumerology.app \"#0f172a\" lumen-name-numerology"
   },
   "dependencies": {
     "@hookform/resolvers": "3.10.0",
