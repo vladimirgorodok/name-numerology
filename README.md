@@ -1,11 +1,22 @@
 # Числовой профиль имени
 
+[![Build APK](https://github.com/vladimirgorodok/name-numerology/actions/workflows/build-apk.yml/badge.svg)](https://github.com/vladimirgorodok/name-numerology/actions/workflows/build-apk.yml)
+
 Расчёт числовых профилей имён по дням недели и месяцам.
 
 ## Что это
 
 Автономное приложение без привязки к внешним платформам и аккаунтам.
 Android-сборка (Capacitor) включает интерфейс внутрь APK.
+
+## Установка (Android)
+
+Готовый APK — на странице релиза:
+
+**[Скачать Числовой профиль имени APK](https://github.com/vladimirgorodok/name-numerology/releases/latest/download/name-numerology.apk)** · [все релизы](https://github.com/vladimirgorodok/name-numerology/releases)
+
+APK собирается автоматически в GitHub Actions при каждом изменении
+(workflow `build-apk.yml`) и прикладывается к релизу по тегу `v*`.
 
 ## Возможности
 
